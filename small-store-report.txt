@@ -1,0 +1,80 @@
+=====================================
+         SHOPPING ROUTE REPORT        
+=====================================
+
+Alpha (distance weight):   0.30
+Beta  (preference weight): 0.70
+→ You care more about PREFERENCE than distance.
+
+--- Comparison of Methods ---
+Method                Distance     Preference
+------------------------------------------
+Brute Force              47.27          42.00
+Nearest Neighbor         51.64          42.00
+2-Opt                    47.27          42.00
+
+········································
+
+>> Brute Force Method
+Total distance:   47.27
+Total preference: 42.00
+Route:
+   Entrance (0.00,0.00)
+      ↓
+   Marshmallow (10.00,7.50)
+      ↓
+   Applemist (9.00,13.00)
+      ↓
+   Cloudylake (15.00,9.00)
+      ↓
+   Gigi (16.00,5.00)
+      ↓
+   Secretgarden (15.50,3.00)
+      ↓
+   Entrance (0.00,0.00)
+
+········································
+
+>> Nearest Neighbor Method
+Total distance:   51.64
+Total preference: 42.00
+Route:
+   Entrance (0.00,0.00)
+      ↓
+   Marshmallow (10.00,7.50)
+      ↓
+   Cloudylake (15.00,9.00)
+      ↓
+   Gigi (16.00,5.00)
+      ↓
+   Secretgarden (15.50,3.00)
+      ↓
+   Applemist (9.00,13.00)
+      ↓
+   Entrance (0.00,0.00)
+
+········································
+
+>> 2-opt Improvement Method
+Total distance:   47.27
+Total preference: 42.00
+Route:
+   Entrance (0.00,0.00)
+      ↓
+   Secretgarden (15.50,3.00)
+      ↓
+   Gigi (16.00,5.00)
+      ↓
+   Cloudylake (15.00,9.00)
+      ↓
+   Applemist (9.00,13.00)
+      ↓
+   Marshmallow (10.00,7.50)
+      ↓
+   Entrance (0.00,0.00)
+
+········································
+
+=====================================
+ End of report. Happy shopping! 🛒 
+=====================================
